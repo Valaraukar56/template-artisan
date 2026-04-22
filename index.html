@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bernard Plomberie — Artisan plombier chauffagiste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,600;0,700;0,800;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BANDEAU URGENCE -->
+  <div class="topbar">
+    <div class="topbar__item">
+      <span class="dot"></span>
+      <strong>Urgence 24h/24 — 7j/7</strong>
+    </div>
+    <a href="tel:0478000000" class="topbar__phone">📞 04 78 XX XX XX</a>
+    <div class="topbar__item">Intervention sous 2h sur Lyon & agglomération</div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="#" class="nav__logo">
+      <span class="nav__logo-icon">🔧</span>
+      <div>
+        <strong>Bernard</strong>
+        <span>Plomberie · Chauffage</span>
+      </div>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#services">Prestations</a></li>
+      <li><a href="#zone">Zone d'intervention</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#avis">Avis</a></li>
+      <li><a href="#devis" class="nav__cta">Devis gratuit</a></li>
+    </ul>
+    <button class="nav__burger" aria-label="Menu"><span></span><span></span></button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__left">
+      <div class="hero__badges">
+        <span class="badge"><strong>25 ans</strong> d'expérience</span>
+        <span class="badge"><strong>RGE</strong> Qualibat</span>
+        <span class="badge">★ 4,9/5 <span>(186 avis)</span></span>
+      </div>
+      <h1 class="hero__title">
+        Votre artisan plombier<br />
+        <span class="hero__title-accent">fiable et réactif</span>,<br />
+        à Lyon et alentours.
+      </h1>
+      <p class="hero__desc">
+        Installation, dépannage, rénovation de salle de bain, entretien de chaudière.
+        Devis gratuit sous 24h, prix fixes, travail garanti 2 ans.
+      </p>
+      <div class="hero__actions">
+        <a href="#devis" class="btn btn--primary">
+          Demander un devis gratuit
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:0478000000" class="btn btn--secondary">
+          📞 04 78 XX XX XX
+        </a>
+      </div>
+
+      <div class="hero__trust">
+        <div class="trust-item">
+          <strong>+3 200</strong>
+          <span>chantiers réalisés</span>
+        </div>
+        <div class="trust-item">
+          <strong>2h</strong>
+          <span>délai d'intervention</span>
+        </div>
+        <div class="trust-item">
+          <strong>2 ans</strong>
+          <span>de garantie</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__right">
+      <div class="hero__img"></div>
+      <div class="hero__quote">
+        <div class="quote__avatar"></div>
+        <div>
+          <p>"Appelé à 22h pour une fuite, chez moi à 23h15. Réparé et nettoyé. Bernard, c'est du sérieux."</p>
+          <strong>Michel R., Villeurbanne</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="certifs">
+    <p>Certifications & assurances :</p>
+    <div class="certifs__row">
+      <span class="certif">RGE Qualibat</span>
+      <span class="certif">Chauffagiste agréé</span>
+      <span class="certif">Assurance décennale</span>
+      <span class="certif">Garantie 2 ans</span>
+      <span class="certif">Éligible aides de l'État</span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-head">
+      <span class="tagline">Nos prestations</span>
+      <h2 class="h-title">De la <em>fuite urgente</em><br />à la <em>salle de bain complète</em>.</h2>
+    </div>
+
+    <div class="services__grid">
+      <article class="service">
+        <div class="service__icon">🚨</div>
+        <h3>Dépannage d'urgence</h3>
+        <p>Fuite, canalisation bouchée, chauffe-eau en panne. Intervention 24h/24, 7j/7 sur Lyon et sa banlieue.</p>
+        <ul>
+          <li>Déplacement sous 2h</li>
+          <li>Tarif annoncé avant intervention</li>
+          <li>Pas de supplément week-end</li>
+        </ul>
+        <a href="tel:0478000000" class="service__link">Appeler maintenant →</a>
+      </article>
+
+      <article class="service">
+        <div class="service__icon">🚿</div>
+        <h3>Rénovation salle de bain</h3>
+        <p>Conception, fourniture, pose. De la douche à l'italienne à la salle de bain PMR, on gère tout de A à Z.</p>
+        <ul>
+          <li>Plans 3D offerts</li>
+          <li>Coordination des corps de métier</li>
+          <li>Chantier respectueux</li>
+        </ul>
+        <a href="#devis" class="service__link">Demander un devis →</a>
+      </article>
+
+      <article class="service service--highlight">
+        <div class="service__icon">🔥</div>
+        <h3>Chauffage & chaudière</h3>
+        <p>Installation, entretien obligatoire, remplacement. Gaz, fuel, pompe à chaleur — agréé toutes marques.</p>
+        <ul>
+          <li>Entretien annuel à partir de 95€</li>
+          <li>Aide MaPrimeRénov' possible</li>
+          <li>Contrat d'entretien disponible</li>
+        </ul>
+        <a href="#devis" class="service__link">Demander un devis →</a>
+      </article>
+
+      <article class="service">
+        <div class="service__icon">💧</div>
+        <h3>Plomberie générale</h3>
+        <p>Installation sanitaire, remplacement de robinetterie, pose de WC, raccordement machine à laver.</p>
+        <ul>
+          <li>Matériel de qualité (Grohe, Hansgrohe)</li>
+          <li>Devis transparent</li>
+          <li>Garantie pièces et main d'œuvre</li>
+        </ul>
+        <a href="#devis" class="service__link">Demander un devis →</a>
+      </article>
+
+      <article class="service">
+        <div class="service__icon">🌡️</div>
+        <h3>Pompe à chaleur</h3>
+        <p>Étude thermique, installation PAC air/eau, air/air. Réduisez votre facture de 60% tout en étant éligible aux aides.</p>
+        <ul>
+          <li>Bilan énergétique offert</li>
+          <li>Éligible MaPrimeRénov'</li>
+          <li>Certifié RGE</li>
+        </ul>
+        <a href="#devis" class="service__link">Demander un devis →</a>
+      </article>
+
+      <article class="service">
+        <div class="service__icon">🏢</div>
+        <h3>Entreprises & syndics</h3>
+        <p>Contrats d'entretien pour immeubles, bureaux, commerces. Intervention prioritaire et facturation simplifiée.</p>
+        <ul>
+          <li>Interlocuteur dédié</li>
+          <li>Rapports d'intervention détaillés</li>
+          <li>Tarifs préférentiels</li>
+        </ul>
+        <a href="#devis" class="service__link">Nous contacter →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ZONE -->
+  <section class="zone" id="zone">
+    <div class="zone__content">
+      <span class="tagline">Zone d'intervention</span>
+      <h2 class="h-title">Lyon et <em>30 communes</em><br />autour de vous.</h2>
+      <p>Je me déplace dans toute la métropole lyonnaise. Le déplacement est inclus dans les devis — pas de mauvaise surprise à l'arrivée.</p>
+      <div class="zone__cities">
+        <span>Lyon (tous arrondissements)</span>
+        <span>Villeurbanne</span>
+        <span>Caluire-et-Cuire</span>
+        <span>Bron</span>
+        <span>Vénissieux</span>
+        <span>Tassin-la-Demi-Lune</span>
+        <span>Écully</span>
+        <span>Saint-Priest</span>
+        <span>Vaulx-en-Velin</span>
+        <span>Meyzieu</span>
+        <span>Rillieux-la-Pape</span>
+        <span>Décines-Charpieu</span>
+        <span>+ voir toutes les communes</span>
+      </div>
+    </div>
+    <div class="zone__map">
+      <div class="map__pin map__pin--1"><span>📍</span></div>
+      <div class="map__pin map__pin--2"><span>📍</span></div>
+      <div class="map__pin map__pin--3"><span>📍</span></div>
+      <div class="map__pin map__pin--4"><span>📍</span></div>
+      <div class="map__center">
+        <strong>LYON</strong>
+        <span>Zone principale</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÉALISATIONS -->
+  <section class="realisations" id="realisations">
+    <div class="section-head">
+      <span class="tagline">Dernières réalisations</span>
+      <h2 class="h-title">Du <em>travail propre</em>,<br />photos à l'appui.</h2>
+    </div>
+    <div class="realisations__grid">
+      <article class="real">
+        <div class="real__img real__img--1"></div>
+        <div class="real__info">
+          <span>Rénovation · Lyon 6e</span>
+          <strong>Salle de bain complète — 15m²</strong>
+          <p>Douche italienne, double vasque, meuble sur-mesure. 3 semaines de chantier.</p>
+        </div>
+      </article>
+      <article class="real">
+        <div class="real__img real__img--2"></div>
+        <div class="real__info">
+          <span>Installation · Villeurbanne</span>
+          <strong>Pompe à chaleur air/eau</strong>
+          <p>Remplacement d'une chaudière fuel par PAC. Aide MaPrimeRénov' de 4 200€ obtenue.</p>
+        </div>
+      </article>
+      <article class="real">
+        <div class="real__img real__img--3"></div>
+        <div class="real__info">
+          <span>Dépannage · Caluire</span>
+          <strong>Fuite cachée dans un mur</strong>
+          <p>Détection par caméra thermique, réparation sans casser le carrelage.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section class="avis" id="avis">
+    <div class="avis__top">
+      <div class="avis__score">
+        <strong>4,9 / 5</strong>
+        <div class="stars">★★★★★</div>
+        <span>186 avis Google vérifiés</span>
+      </div>
+      <div>
+        <span class="tagline">Ils m'ont fait confiance</span>
+        <h2 class="h-title">Des clients qui<br /><em>reviennent</em> et <em>recommandent</em>.</h2>
+      </div>
+    </div>
+    <div class="avis__grid">
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Intervention rapide, prix correct, travail soigné. Bernard explique tout ce qu'il fait. Je recommande les yeux fermés."</p>
+        <footer>
+          <strong>Sophie M.</strong>
+          <span>Lyon 3e · Il y a 2 semaines</span>
+        </footer>
+      </article>
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Refait toute ma salle de bain. Respect des délais, chantier propre tous les soirs. Résultat impeccable."</p>
+        <footer>
+          <strong>Jean-Philippe T.</strong>
+          <span>Écully · Il y a 1 mois</span>
+        </footer>
+      </article>
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Un plombier honnête, ça existe. Il m'a même évité un changement de chaudière alors qu'un concurrent voulait me vendre du neuf."</p>
+        <footer>
+          <strong>Pierre D.</strong>
+          <span>Villeurbanne · Il y a 3 mois</span>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <!-- DEVIS -->
+  <section class="devis" id="devis">
+    <div class="devis__inner">
+      <div class="devis__left">
+        <span class="tagline">Demande de devis</span>
+        <h2 class="h-title">Un devis <em>gratuit</em><br />sous 24h.</h2>
+        <p>Remplissez le formulaire : je vous rappelle dans la journée pour préciser le besoin et, si nécessaire, convenir d'un rendez-vous sur place. Le déplacement pour le devis est gratuit.</p>
+
+        <div class="devis__guarantees">
+          <div class="guarantee">
+            <span>✓</span>
+            <div>
+              <strong>Devis gratuit et sans engagement</strong>
+              <p>Aucun frais caché, prix fixe garanti.</p>
+            </div>
+          </div>
+          <div class="guarantee">
+            <span>✓</span>
+            <div>
+              <strong>Réponse sous 24h ouvrées</strong>
+              <p>Pour les urgences, appelez directement.</p>
+            </div>
+          </div>
+          <div class="guarantee">
+            <span>✓</span>
+            <div>
+              <strong>Travail garanti 2 ans</strong>
+              <p>Pièces et main d'œuvre comprises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="devis__form">
+        <h3>Votre demande</h3>
+        <div class="form-group">
+          <label>Type de prestation</label>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="type" /><span>Dépannage urgent</span></label>
+            <label class="chip"><input type="radio" name="type" /><span>Salle de bain</span></label>
+            <label class="chip"><input type="radio" name="type" /><span>Chaudière</span></label>
+            <label class="chip"><input type="radio" name="type" /><span>Pompe à chaleur</span></label>
+            <label class="chip"><input type="radio" name="type" /><span>Plomberie générale</span></label>
+            <label class="chip"><input type="radio" name="type" /><span>Autre</span></label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" placeholder="Jean Dupont" required />
+          </div>
+          <div class="form-group">
+            <label for="tel">Téléphone</label>
+            <input type="tel" id="tel" placeholder="06 XX XX XX XX" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="vous@email.fr" required />
+          </div>
+          <div class="form-group">
+            <label for="ville">Ville / Code postal</label>
+            <input type="text" id="ville" placeholder="Lyon 3e" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="msg">Décrivez votre besoin</label>
+          <textarea id="msg" rows="4" placeholder="Fuite sous l'évier, chauffe-eau qui ne chauffe plus, rénovation complète…" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full btn--big">
+          Envoyer ma demande
+        </button>
+        <p class="form__legal">🔒 Vos données restent confidentielles. Je vous recontacte sous 24h ouvrées.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="section-head section-head--center">
+      <span class="tagline">Questions fréquentes</span>
+      <h2 class="h-title">Les questions <em>qu'on me pose</em>.</h2>
+    </div>
+    <div class="faq__list">
+      <details class="faq-item" open>
+        <summary>Quels sont vos tarifs ?</summary>
+        <p>Déplacement gratuit pour un devis sur Lyon et la première couronne. Tarif horaire à partir de 55€ HT. Forfaits pour prestations courantes : remplacement de WC dès 290€, entretien chaudière dès 95€. Devis détaillé avant toute intervention.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Intervenez-vous le week-end ?</summary>
+        <p>Oui, en cas d'urgence, 24h/24 et 7j/7 — y compris dimanches et jours fériés. Sans supplément les samedis avant 18h. Majoration de 30% la nuit et les dimanches.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Proposez-vous des facilités de paiement ?</summary>
+        <p>Paiement en 3 fois sans frais possible à partir de 1 500€. Acompte de 30% à la signature, solde à la fin des travaux. Tous moyens de paiement acceptés.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Quelles aides de l'État puis-je obtenir ?</summary>
+        <p>Étant certifié RGE Qualibat, mes prestations sont éligibles à MaPrimeRénov', aux CEE, à l'éco-PTZ et à la TVA réduite à 5,5%. Je vous accompagne dans le montage des dossiers d'aide.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Y a-t-il une garantie sur vos travaux ?</summary>
+        <p>Oui, tous mes travaux sont garantis 2 ans (pièces et main d'œuvre). Pour les installations majeures (chaudière, PAC, salle de bain complète), vous bénéficiez en plus de la garantie décennale.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="final-cta">
+    <div class="final-cta__inner">
+      <div>
+        <h2 class="h-title h-title--light">Une <em>urgence</em> ?<br />Un <em>projet</em> ?</h2>
+        <p>Appelez-moi directement. Je réponds personnellement, pas de standard, pas d'attente.</p>
+      </div>
+      <div class="final-cta__actions">
+        <a href="tel:0478000000" class="btn btn--light btn--big">
+          📞 04 78 XX XX XX
+        </a>
+        <a href="#devis" class="btn btn--outline btn--big">Devis en ligne</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__logo">🔧 Bernard Plomberie</p>
+        <p>Artisan plombier chauffagiste à Lyon.<br />25 ans d'expérience, RGE Qualibat.</p>
+        <p class="footer__siret">SIRET 123 456 789 00012<br />Assurance décennale MMA n° 01234567</p>
+      </div>
+      <nav class="footer__nav">
+        <strong>Prestations</strong>
+        <a href="#">Dépannage urgent</a>
+        <a href="#">Salle de bain</a>
+        <a href="#">Chaudière</a>
+        <a href="#">Pompe à chaleur</a>
+      </nav>
+      <nav class="footer__nav">
+        <strong>Zone</strong>
+        <a href="#">Lyon</a>
+        <a href="#">Villeurbanne</a>
+        <a href="#">Caluire</a>
+        <a href="#">Voir toutes les communes</a>
+      </nav>
+      <nav class="footer__nav">
+        <strong>Contact</strong>
+        <a href="tel:0478000000">04 78 XX XX XX</a>
+        <a href="#">contact@bernard-plomberie.fr</a>
+        <a href="#">Lun–Sam 7h–19h</a>
+        <a href="#">Urgences 24/7</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Bernard Plomberie</p>
+      <p>Mentions légales · CGV · Politique de confidentialité</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
