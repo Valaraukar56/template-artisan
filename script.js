@@ -16,11 +16,31 @@ document.querySelectorAll('.faq-item').forEach(item => {
   });
 });
 
-document.querySelector('.devis__form')?.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const btn = e.target.querySelector('button[type="submit"]');
-  const original = btn.innerHTML;
-  btn.innerHTML = '✓ Demande envoyée — je vous rappelle sous 24h';
-  btn.disabled = true;
-  setTimeout(() => { btn.innerHTML = original; btn.disabled = false; e.target.reset(); }, 3500);
-});
+// Formulaire de devis : envoi vers Formspree sans rechargement de page
+const devisForm = document.querySelector('.devis__form');
+if (devisForm) {
+  devisForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = devisForm.querySelector('button[type="submit"]');
+    const error = devisForm.querySelector('.form__error');
+    const success = devisForm.querySelector('.form__success');
+    const original = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Envoi en cours...';
+    error.hidden = true;
+    try {
+      const res = await fetch(devisForm.action, {
+        method: 'POST',
+        body: new FormData(devisForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      Array.from(devisForm.children).forEach(el => { el.hidden = (el !== success); });
+      devisForm.reset();
+    } catch (err) {
+      error.hidden = false;
+      btn.disabled = false;
+      btn.textContent = original;
+    }
+  });
+}
